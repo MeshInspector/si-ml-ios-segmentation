@@ -1,0 +1,2 @@
+ultralytics-thop==2.0.20
+ultralytics==8.4.89

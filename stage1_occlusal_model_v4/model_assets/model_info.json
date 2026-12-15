@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "source_experiment": "stage1_occlusal_model_v4",
+  "sha256": "05CACA3C9DD477C2DE2A3DCC1D8734F2DA4FC4F3F3B5EAF198FF8ACCA5218452",
+  "dataset_name": "undisclosed",
+  "model": "yolo26l-seg",
+  "task": "segment",
+  "class_names": [
+    "molar",
+    "premolar",
+    "canine",
+    "upper_central_incisor",
+    "upper_lateral_incisor",
+    "lower_incisor"
+  ],
+  "training": {
+    "imgsz": 1024,
+    "rect": false,
+    "mask_ratio": 4
+  },
+  "expected_tooth_order": {
+    "axis": "image_left_to_right",
+    "upper": [
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "lower": [
+      48,
+      47,
+      46,
+      45,
+      44,
+      43,
+      42,
+      41,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "inference": {
+    "imgsz": 1024,
+    "rect": true,
+    "retina_masks": true,
+    "conf": 0.25,
+    "iou": 0.7,
+    "agnostic_nms": false
+  },
+  "expected_input_size": {
+    "width": 1024,
+    "height": 1024
+  },
+  "preprocess": {
+    "grayscale_policy": "replicate",
+    "rgba_policy": "drop_alpha",
+    "normalize": {
+      "enabled": "auto",
+      "mode": "percentile",
+      "percentile_low": 0,
+      "percentile_high": 100,
+      "background_value": 0
+    }
+  },
+  "instance_filter": {
+    "enabled": true,
+    "mask_nms_iou": 0.8,
+    "min_visible_pixels": 32,
+    "min_retained_fraction": 0.01
+  }
+}

@@ -1,0 +1,16 @@
+* text=auto eol=lf
+
+*.pt binary
+*.pth binary
+*.onnx binary
+*.png binary
+*.jpg binary
+
+stage1_occlusal_model_v1/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+stage2_cylindrical_model_v1/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+stage1_occlusal_model_v2/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+stage2_cylindrical_model_v2/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+stage1_occlusal_model_v3/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+stage1_occlusal_model_v4/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+stage2_cylindrical_v3_gray/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text
+stage2_cylindrical_v3_color/model_assets/checkpoints/checkpoint.pt filter=lfs diff=lfs merge=lfs -text

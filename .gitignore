@@ -1,0 +1,50 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+build/
+dist/
+*.egg-info/
+wheels/
+
+# Local test utilities and generated Docker/Lambda artifacts. Keep only the
+# usage instructions in the standalone production repository.
+test/
+stage1_occlusal_model_v1/tests/
+stage2_cylindrical_model_v1/tests/
+stage1_occlusal_model_v2/tests/
+stage2_cylindrical_model_v2/tests/
+stage1_occlusal_model_v3/tests/
+stage1_occlusal_model_v4/tests/
+stage2_cylindrical_v3_gray/tests/
+stage2_cylindrical_v3_color/tests/
+request*.json
+response*.json
+*_instance_mask.png
+
+# Local comparison and runtime output.
+outputs/
+docker_output/
+Ultralytics/
+
+# Terraform. .terraform.lock.hcl IS committed.
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+terraform.tfvars
+*.auto.tfvars
+crash.log

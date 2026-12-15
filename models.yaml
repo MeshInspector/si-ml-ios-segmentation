@@ -1,0 +1,52 @@
+default_by_type:
+  occlusal: stage1_occlusal_model_v4
+  cylindrical: stage2_cylindrical_v3_gray
+
+models:
+  - variant: stage1_occlusal_model_v1
+    type: occlusal
+    name: "IOS Occlusal Segmentation v1"
+    description: "YOLO26l-seg instance segmentation of teeth on occlusal renders, imgsz 1024."
+    deprecated: true
+
+  - variant: stage1_occlusal_model_v2
+    type: occlusal
+    name: "IOS Occlusal Segmentation v2"
+    description: "YOLO26l-seg, occlusal renders 1024x1024. More bad cases trained."
+    deprecated: true
+
+  - variant: stage1_occlusal_model_v3
+    type: occlusal
+    name: "IOS Occlusal Segmentation v3"
+    description: "YOLO26l-seg, occlusal renders 1024x1024. More bad cases trained. Seven-view multiview training."
+    deprecated: true
+
+  - variant: stage1_occlusal_model_v4
+    type: occlusal
+    name: "IOS Occlusal Segmentation v4"
+    description: "YOLO26l-seg, occlusal renders 1024x1024. Fine-tuned on corrected annotations."
+    deprecated: false
+
+  - variant: stage2_cylindrical_model_v1
+    type: cylindrical
+    name: "IOS Cylindrical Segmentation v1"
+    description: "YOLO26l-seg instance segmentation of teeth on cylindrical unwrap renders, imgsz 1280x320."
+    deprecated: true
+
+  - variant: stage2_cylindrical_model_v2
+    type: cylindrical
+    name: "IOS Cylindrical Segmentation v2"
+    description: "YOLO26l-seg, cylindrical unwrap 1280x320. More bad cases trained."
+    deprecated: true
+
+  - variant: stage2_cylindrical_v3_gray
+    type: cylindrical
+    name: "IOS Cylindrical Grayscale Segmentation v3"
+    description: "YOLO26l-seg, grayscale cylindrical unwrap 1280x320."
+    deprecated: false
+
+  - variant: stage2_cylindrical_v3_color
+    type: cylindrical
+    name: "IOS Cylindrical Color Segmentation v3"
+    description: "YOLO26l-seg, color cylindrical unwrap 1280x320."
+    deprecated: true
